@@ -1,5 +1,3 @@
-# Installation guide
-
 In this guide we want to show you a detailed instruction on how to install the Toolbox.
 
 ### Content:
