@@ -48,4 +48,4 @@ Hit `Start` and the installation will start. The unit will reboot several times!
 
 
 
-
+https://www.drive2.ru/l/600490854880126611/
