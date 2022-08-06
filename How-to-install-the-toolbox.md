@@ -8,7 +8,7 @@ In this guide we want to show you a detailed instruction on how to install the T
 ***
 
 ## 1. Installing the toolbox via SD
-### Additional info
+**Additional info**
 If you're owning the following systems **with navigation**, then you can just install the toolbox via SD.
 - VW Discover Media with navigation
 - Skoda Amundsen with navigation
