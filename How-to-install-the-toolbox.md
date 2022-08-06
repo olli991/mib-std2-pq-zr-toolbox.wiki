@@ -18,18 +18,18 @@ _*SD installation on Seat units with firmware 05xx is not possible!_
 
 ***
 
-### 1. Download the latest build OR release of the toolbox:
+### 1.1 Download the latest build OR release of the toolbox:
 You can find the latest release on the right side of the repo. BUT bare in mind that we're also adding some patch compatibility mid releases!
 ![image](https://user-images.githubusercontent.com/55631413/183262425-eb70cf6e-50c5-4f0e-b8a5-d5027008b78a.png)
 
 To download the latest build of the toolbox just copy the master branch into a ZIP and use that:
 ![image](https://user-images.githubusercontent.com/55631413/183262516-2ec3a30c-a4a7-4840-badc-51ace5d7a644.png)
 
-### 2. Unpack the content of the ZIP onto SD
+### 1.2. Unpack the content of the ZIP onto SD
 Unpack everything onto a clean SD. The root of your SD should look like this:
 ![image](https://user-images.githubusercontent.com/55631413/183262613-a6b0576c-8374-4334-9fef-6b964d64b4ba.png)
 
-### 3. Installing the toolbox
+### 1.3. Installing the toolbox
 Go into Servicemenu by longpressing the `Menu` button on your unit.
 
 It will kinda look like this (depending on your brand):
