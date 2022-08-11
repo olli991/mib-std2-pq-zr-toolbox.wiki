@@ -65,6 +65,11 @@ Hit `Start` and the installation will start. The unit will reboot several times!
 
 
 
+## 3. Installing via eMMC
+This part is about to be written. WIP
+
+
+
 ## 4. Installation via console/telnet
 This method is only possible if you've activated the console / telnet before. 
 Read more about that HERE.
