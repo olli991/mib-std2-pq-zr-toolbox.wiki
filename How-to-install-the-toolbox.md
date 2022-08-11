@@ -12,6 +12,7 @@ In this guide we want to show you a detailed instruction on how to install the T
 ## 1. Downloading the Toolbox
 There are two ways of downloading the Toolbox!
 
+
 ### 1.1 Downloading the latest published release
 Releases are builds which contain every change up to the date of the release. New stuff can only be added by releasing a new build / release.
 Release are most likely tested and are working builds.
@@ -21,10 +22,12 @@ You can find the latest release on the right side of the repo:
 Download it by clicking on the ZIP:<br>
 ![image](https://user-images.githubusercontent.com/55631413/184179662-ac0feb39-5da6-4fb1-9e20-914b922eb402.png)
 
+
 ### 1.2 Downloading the master branch with all changes to the current date
 You can always "clone" the master branch of the repo. This way you can get changes that are made in between releases and don't have to wait on the next release. It can contain bugs!
 To download the latest copy of the master branch, open the folowing menu and download it as ZIP:<br>
 ![image](https://user-images.githubusercontent.com/55631413/183262516-2ec3a30c-a4a7-4840-badc-51ace5d7a644.png)
+
 
 
 ## 2. Installing the toolbox via SD card / flashdrive
@@ -36,9 +39,11 @@ If you're owning the following systems **with navigation**, then you can just in
 
 _*SD installation on Seat units with firmware 05xx or VW above 06xx is not possible!_
 
+
 ### 2.1 Unpack the content of the ZIP onto SD card / flashdrive
 Unpack everything onto a clean SD card / flashdrive. The root should look like this:<br>
 ![image](https://user-images.githubusercontent.com/55631413/183262613-a6b0576c-8374-4334-9fef-6b964d64b4ba.png)
+
 
 ### 2.2 Installing the toolbox
 Go into Servicemenu by longpressing the `Menu` button on your unit.
@@ -59,16 +64,20 @@ Choose the release `MIBStd2_Online_Approval` and you'll get a list of all update
 Hit `Start` and the installation will start. The unit will reboot several times!
 
 
+
 ## 4. Installation via console/telnet
 This method is only possible if you've activated the console / telnet before. 
 Read more about that HERE.
+
 
 ### 4.1 Unpack the content of the ZIP onto SD card / flashdrive
 Unpack everything onto a clean SD card / flashdrive. The root of your SD card / flashdrive should look like this:<br>
 ![image](https://user-images.githubusercontent.com/55631413/183262613-a6b0576c-8374-4334-9fef-6b964d64b4ba.png)
 
+
 ### (Optional) 4.2 Removing metainfo.txt
 Remove `metainfo2.txt` from the root of the SD card / flashdrive so that when you insert a SD card / flashdrive into the unit, the annoying endless reading indicator does not appear.
+
 
 ### 4.3 Connecting to your unit via console
 There are two ways to connect to your unit, [UART](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#431-connecting-via-uart) or via USB and [D-LINK](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#432-connection-via-d-link-and-telnet).
@@ -108,6 +117,7 @@ You will be greeted by the consol login promt:<br>
 Enter login: `root` and Password: `root` and hit enter afterwards. If you see `imx6:/#` you're successfully connected:<br>
 ![DLINK-Terminal 2](https://user-images.githubusercontent.com/55631413/184200548-4de9448a-b6bd-467f-a8b3-b23b4e1e8344.png)
 
+
 ### 4.4 Inserting SD card / flashdrive and start installation
 After you're successfully connected to your unit insert your SD card / flashdrive into the unit. It's recommended to disconnect all other SD cards or flashdrives!
 
@@ -127,7 +137,6 @@ You'll get this:<br>
 ![Terminal-Installation](https://user-images.githubusercontent.com/55631413/184207551-cfcffa56-646e-42c9-b8a1-4c95c2de1a26.png)
 
 
-***
 
 ## 5. Accessing the Toolbox
 You've installed the Toolbox successfully and now want to access it?
@@ -153,5 +162,3 @@ After opening this you'll be greeted by the GEM (Green Engineering Menu). If you
 
 Opening this entry you'll be finally inside the Toolbox:<br>
 ![MST2-GEM-Toolbox](https://user-images.githubusercontent.com/55631413/184177120-017a48c9-5bc2-4846-a69c-c193d1ce4352.png)
-
-https://www.drive2.ru/l/600490854880126611/
