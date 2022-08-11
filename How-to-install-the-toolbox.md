@@ -37,7 +37,7 @@ If you're owning the following systems **with navigation**, then you can just in
 - Skoda Amundsen with navigation
 - Seat System with navigation*
 
-_*SD installation on Seat units with firmware 05xx or VW above 06xx is not possible!_
+_*SD installation on Seat units with firmware 05xx or VW above 06xx is not possible! Addition info can be read [HERE](https://mibwiki.one/doc/fw-patch-overview-newest-available-fw-online-approvalsd-patch-possibility-lp6tfDSrpl)_
 
 
 ### 2.1 Unpack the content of the ZIP onto SD card / flashdrive
@@ -93,7 +93,7 @@ Choose connection type `Serial` and `Telnet`.<br>
 
 After that click on `Open` at the bottom.
 
-If you connected everything correctly you'll be greeted by the console.
+If you connected everything correctly you'll be greeted by the console.<br>
 INSERT PICTURE HERE
 
 #### 4.3.2 Connection via D-LINK and Telnet
