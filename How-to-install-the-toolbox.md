@@ -2,7 +2,7 @@ In this guide we want to show you a detailed instruction on how to install the T
 
 ### Content
 1. [Downloading the Toolbox](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#1-downloading-the-toolbox)
-2. [Installation via SD card](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#2-installing-the-toolbox-via-sd)
+2. [Installation via SD card / flashdrive](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#2-installing-the-toolbox-via-sd)
 3. Installation via eMMC
 4. [Installation via console/telnet](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#4-installation-via-consoletelnet)
 5. [Accessing the Toolbox](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#5-accessing-the-toolbox)
@@ -27,7 +27,7 @@ To download the latest copy of the master branch, open the folowing menu and dow
 ![image](https://user-images.githubusercontent.com/55631413/183262516-2ec3a30c-a4a7-4840-badc-51ace5d7a644.png)
 
 
-## 2. Installing the toolbox via SD
+## 2. Installing the toolbox via SD card / flashdrive
 **Additional info**
 If you're owning the following systems **with navigation**, then you can just install the toolbox via SD.
 - VW Discover Media with navigation
@@ -36,8 +36,8 @@ If you're owning the following systems **with navigation**, then you can just in
 
 _*SD installation on Seat units with firmware 05xx or VW above 06xx is not possible!_
 
-### 2.1 Unpack the content of the ZIP onto SD
-Unpack everything onto a clean SD. The root of your SD should look like this:<br>
+### 2.1 Unpack the content of the ZIP onto SD card / flashdrive
+Unpack everything onto a clean SD card / flashdrive. The root should look like this:<br>
 ![image](https://user-images.githubusercontent.com/55631413/183262613-a6b0576c-8374-4334-9fef-6b964d64b4ba.png)
 
 ### 2.2 Installing the toolbox
@@ -49,7 +49,7 @@ It will kinda look like this (depending on your brand):<br>
 Click on `Software update/versions` and search for the `Update` button:<br>
 ![MST2-Software Info Screen](https://user-images.githubusercontent.com/55631413/184170416-f886a2d7-886f-461e-b3fd-1a14a01f51d1.png)
 
-After that choose `SD card`, usually it's not greyed out:<br>
+After that choose `SD card` or `USB`, usually it's not greyed out:<br>
 ![MST2-Software Update 1](https://user-images.githubusercontent.com/55631413/184170460-35816fac-a5b8-4c10-b536-3009f9d91708.png)
 
 Choose the release `MIBStd2_Online_Approval` and you'll get a list of all updated modules next.<br>
@@ -63,14 +63,14 @@ Hit `Start` and the installation will start. The unit will reboot several times!
 This method is only possible if you've activated the console / telnet before. 
 Read more about that HERE.
 
-### 4.1 Unpack the content of the ZIP onto SD
-Unpack everything onto a clean SD. The root of your SD should look like this:<br>
+### 4.1 Unpack the content of the ZIP onto SD card / flashdrive
+Unpack everything onto a clean SD card / flashdrive. The root of your SD card / flashdrive should look like this:<br>
 ![image](https://user-images.githubusercontent.com/55631413/183262613-a6b0576c-8374-4334-9fef-6b964d64b4ba.png)
 
 ### (Optional) 4.2 Removing metainfo.txt
-Remove `metainfo2.txt` from the root of the SD card so that when you insert a SD card into the unit, the annoying endless reading indicator does not appear.
+Remove `metainfo2.txt` from the root of the SD card / flashdrive so that when you insert a SD card / flashdrive into the unit, the annoying endless reading indicator does not appear.
 
-### 4.3 Connecting to to your unit via console
+### 4.3 Connecting to your unit via console
 There are two ways to connect to your unit, [UART](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#431-connecting-via-uart) or via USB and [D-LINK](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#432-connection-via-d-link-and-telnet).
 
 #### 4.3.1 Connecting via UART
@@ -108,11 +108,11 @@ You will be greeted by the consol login promt:<br>
 Enter login: `root` and Password: `root` and hit enter afterwards. If you see `imx6:/#` you're successfully connected:<br>
 ![DLINK-Terminal 2](https://user-images.githubusercontent.com/55631413/184200548-4de9448a-b6bd-467f-a8b3-b23b4e1e8344.png)
 
-### 4.4 Inserting SD card and start installation
-After you're successfully connected to your unit insert your SD card or flashdrive into the unit. It's recommended to disconnect all other SD cards or flashdrives!
+### 4.4 Inserting SD card / flashdrive and start installation
+After you're successfully connected to your unit insert your SD card / flashdrive into the unit. It's recommended to disconnect all other SD cards or flashdrives!
 
 #### (Optional) 4.4.1 Find the mount of the SD card / flashdrive
-Enter the `mount` command to find out on which path your SD card or flashdrive is actually mounted.
+Enter the `mount` command to find out on which path your SD card / flashdrive is actually mounted.
 Usually it's mounted like the following but it can differ in some rare circumstances:
 - SD1 `/media/mp000`
 - SD2 `/media/mp001`
@@ -123,7 +123,7 @@ Usually it's mounted like the following but it can differ in some rare circumsta
 Enter the following command to start the installation. Change this command to the fitting mount of your SD card / flashdrive:
 `ksh /media/mp000/install.sh`
 
-You'll get:<br>
+You'll get this:<br>
 ![Terminal-Installation](https://user-images.githubusercontent.com/55631413/184207551-cfcffa56-646e-42c9-b8a1-4c95c2de1a26.png)
 
 
