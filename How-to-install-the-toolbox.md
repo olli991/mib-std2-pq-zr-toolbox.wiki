@@ -109,6 +109,22 @@ Enter login: `root` and Password: `root` and hit enter afterwards. If you see `i
 ![DLINK-Terminal 2](https://user-images.githubusercontent.com/55631413/184200548-4de9448a-b6bd-467f-a8b3-b23b4e1e8344.png)
 
 ### 4.4 Inserting SD card and start installation
+After you're successfully connected to your unit insert your SD card or flashdrive into the unit. It's recommended to disconnect all other SD cards or flashdrives!
+
+#### (Optional) 4.4.1 Find the mount of the SD card / flashdrive
+Enter the `mount` command to find out on which path your SD card or flashdrive is actually mounted.
+Usually it's mounted like the following but it can differ in some rare circumstances:
+- SD1 `/media/mp000`
+- SD2 `/media/mp001`
+- USB1 `/media/mp002`
+- ...
+
+#### 4.4.2 Installing the Toolbox via console
+Enter the following command to start the installation. Change this command to the fitting mount of your SD card / flashdrive:
+`ksh /media/mp000/install.sh`
+
+You'll get:<br>
+![Terminal-Installation](https://user-images.githubusercontent.com/55631413/184207551-cfcffa56-646e-42c9-b8a1-4c95c2de1a26.png)
 
 
 ***
