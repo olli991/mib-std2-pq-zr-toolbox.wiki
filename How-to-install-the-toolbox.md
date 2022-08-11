@@ -1,14 +1,32 @@
 In this guide we want to show you a detailed instruction on how to install the Toolbox.
 
 ### Content
-1. [Installation via SD](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#1-installing-the-toolbox-via-sd)
-2. Installation via eMMC
-3. Installation via console/telnet
-4. [Accessing the Toolbox](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#4-accessing-the-toolbox)
+1. Downloading the Toolbox
+2. [Installation via SD card](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#2-installing-the-toolbox-via-sd)
+3. Installation via eMMC
+4. Installation via console/telnet
+5. [Accessing the Toolbox](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#5-accessing-the-toolbox)
 
 ***
 
-## 1. Installing the toolbox via SD
+## 1. Downloading the Toolbox
+There are two ways of downloading the Toolbox!
+
+### 1.1 Downloading the latest published release
+Releases are builds which contain every change up to the date of the release. New stuff can only be added by releasing a new build / release.
+Release are most likely tested and are working builds.
+You can find the latest release on the right side of the repo:
+![image](https://user-images.githubusercontent.com/55631413/183262425-eb70cf6e-50c5-4f0e-b8a5-d5027008b78a.png)
+
+Download it by clicking on the ZIP:
+![image](https://user-images.githubusercontent.com/55631413/184179662-ac0feb39-5da6-4fb1-9e20-914b922eb402.png)
+
+### 1.2 Downloading the master branch with all changes to the current date
+You can always "clone" the master branch of the repo. This way you can get changes that are made in between releases and don't have to wait on the next release. It can contain bugs!
+To download the latest copy of the master branch, open the folowing menu and download it as ZIP:
+![image](https://user-images.githubusercontent.com/55631413/183262516-2ec3a30c-a4a7-4840-badc-51ace5d7a644.png)
+
+## 2. Installing the toolbox via SD
 **Additional info**
 If you're owning the following systems **with navigation**, then you can just install the toolbox via SD.
 - VW Discover Media with navigation
@@ -17,20 +35,11 @@ If you're owning the following systems **with navigation**, then you can just in
 
 _*SD installation on Seat units with firmware 05xx or VW above 06xx is not possible!_
 
-***
-
-### 1.1 Download the latest build OR release of the toolbox:
-You can find the latest release on the right side of the repo. BUT bare in mind that we're also adding some patch compatibility mid releases!
-![image](https://user-images.githubusercontent.com/55631413/183262425-eb70cf6e-50c5-4f0e-b8a5-d5027008b78a.png)
-
-To download the latest build of the toolbox just copy the master branch into a ZIP and use that:
-![image](https://user-images.githubusercontent.com/55631413/183262516-2ec3a30c-a4a7-4840-badc-51ace5d7a644.png)
-
-### 1.2. Unpack the content of the ZIP onto SD
+### 2.2 Unpack the content of the ZIP onto SD
 Unpack everything onto a clean SD. The root of your SD should look like this:
 ![image](https://user-images.githubusercontent.com/55631413/183262613-a6b0576c-8374-4334-9fef-6b964d64b4ba.png)
 
-### 1.3. Installing the toolbox
+### 2.3 Installing the toolbox
 Go into Servicemenu by longpressing the `Menu` button on your unit.
 
 It will kinda look like this (depending on your brand):
@@ -48,11 +57,18 @@ Choose the release `MIBStd2_Online_Approval` and you'll get a list of all update
 
 Hit `Start` and the installation will start. The unit will reboot several times!
 
+***
+
+## 4. Installation via console/telnet
+This method is only possible if you've activated the console / telnet before. 
+Read more about that HERE.
+
+4.1 
 
 
 ***
 
-## 4. Accessing the Toolbox
+## 5. Accessing the Toolbox
 You've installed the Toolbox successfully and now want to access it?
 
 ### 4.1 Activate Developer Mode / Engineering Mode of the unit
@@ -64,7 +80,7 @@ To activate this mode you need some kind of diagnostic software like OBD11, VCDS
 
 _*With OBD11 it should just work like this. With VCDS you need to authorize yourself beforehand with `S12345`. In VCP you need to change the session to `Engineer Mode` and authorize yourself with the code `20103`._
 
-### 4.2 Accessing the Green Menu and the Toolbox
+### 5.2 Accessing the Green Menu and the Toolbox
 If you managed to active Devmode on the Unit you'll have an additional entry in the `Service Menu` called `Testmode`:
 ![MST2-Testmode](https://user-images.githubusercontent.com/55631413/184176280-bc584fb4-c522-4d1e-9674-60d8e1a3eca3.png)
 
