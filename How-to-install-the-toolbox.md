@@ -4,7 +4,7 @@ In this guide we want to show you a detailed instruction on how to install the T
 1. [Installation via SD](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#1-installing-the-toolbox-via-sd)
 2. Installation via eMMC
 3. Installation via console/telnet
-4. Accessing the Toolbox
+4. [Accessing the Toolbox](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#4-accessing-the-toolbox)
 
 ***
 
@@ -62,7 +62,7 @@ To activate this mode you need some kind of diagnostic software like OBD11, VCDS
 - Head into the `Adaptation channels`
 - Search for `Developer mode` and switch it to `active`*
 
-*With OBD11 it should just work like this. With VCDS you need to authorize yourself beforehand with `S12345`. In VCP you need to change the session to `Engineer Mode` and authorize yourself with the code `20103`.
+_*With OBD11 it should just work like this. With VCDS you need to authorize yourself beforehand with `S12345`. In VCP you need to change the session to `Engineer Mode` and authorize yourself with the code `20103`._
 
 ### 4.2 Accessing the Green Menu and the Toolbox
 If you managed to active Devmode on the Unit you'll have an additional entry in the `Service Menu` called `Testmode`:
@@ -71,7 +71,7 @@ If you managed to active Devmode on the Unit you'll have an additional entry in 
 In the `Testmode` menu you'll find the `Green Engineering Menu` option:
 ![MST2-Testmode-GEM](https://user-images.githubusercontent.com/55631413/184176604-c4c045cf-4668-4856-b407-7d67664429b6.png)
 
-After opening this you'll be greeted by the GEM (Green Engineering Menu). If your installation went successfully you'll now find the entry `mibstd2_ttolbox` in this menu:
+After opening this you'll be greeted by the GEM (Green Engineering Menu). If your installation went successfully you'll now find the entry `mibstd2_toolbox` in this menu:
 ![MST2-GEM](https://user-images.githubusercontent.com/55631413/184176928-19107f35-0cde-47ce-b127-3d79f9c6d7d0.png)
 
 Opening this entry you'll be finally inside the Toolbox:
