@@ -14,7 +14,7 @@ If you're owning the following systems **with navigation**, then you can just in
 - Skoda Amundsen with navigation
 - Seat System with navigation*
 
-_*SD installation on Seat units with firmware 05xx is not possible!_
+_*SD installation on Seat units with firmware 05xx or VW above 06xx is not possible!_
 
 ***
 
@@ -38,7 +38,7 @@ It will kinda look like this (depending on your brand):
 Click on `Software update/versions` and search for the `Update` button
 ![MST2-Software Info Screen](https://user-images.githubusercontent.com/55631413/184170416-f886a2d7-886f-461e-b3fd-1a14a01f51d1.png)
 
-After that choose `SD card`, usually its not greyed out:
+After that choose `SD card`, usually it's not greyed out:
 ![MST2-Software Update 1](https://user-images.githubusercontent.com/55631413/184170460-35816fac-a5b8-4c10-b536-3009f9d91708.png)
 
 Choose the release `MIBStd2_Online_Approval` and you'll get a list of all updated modules next.
