@@ -44,6 +44,7 @@ After that choose `SD card`, usually it's not greyed out:
 Choose the release `MIBStd2_Online_Approval` and you'll get a list of all updated modules next.
 ![MST2-Software Update 2](https://user-images.githubusercontent.com/55631413/184170523-2d504128-2713-47b1-a838-360d6af8566d.png)
 ![MST2-Software Update 3](https://user-images.githubusercontent.com/55631413/184170635-4937c520-2c0a-4cf0-ab56-50f349777119.png)
+
 Hit `Start` and the installation will start. The unit will reboot several times!
 
 
