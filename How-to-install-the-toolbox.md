@@ -141,7 +141,8 @@ You'll get this:<br>
 ## 5. Accessing the Toolbox
 You've installed the Toolbox successfully and now want to access it?
 
-### 4.1 Activate Developer Mode / Engineering Mode of the unit
+
+### 5.1 Activate Developer Mode / Engineering Mode of the unit
 The Toolbox is located inside the Green Menu. This menu is only accessable if your unit is in Developer / Engineering Mode.
 To activate this mode you need some kind of diagnostic software like OBD11, VCDS, VCP,...
 - Open the control module `5F`
@@ -149,6 +150,7 @@ To activate this mode you need some kind of diagnostic software like OBD11, VCDS
 - Search for `Developer mode` and switch it to `active`*
 
 _*With OBD11 it should just work like this. With VCDS you need to authorize yourself beforehand with `S12345`. In VCP you need to change the session to `Engineer Mode` and authorize yourself with the code `20103`._
+
 
 ### 5.2 Accessing the Green Menu and the Toolbox
 If you managed to active Devmode on the Unit you'll have an additional entry in the `Service Menu` called `Testmode`:<br>
