@@ -71,7 +71,7 @@ Unpack everything onto a clean SD. The root of your SD should look like this:<br
 Remove `metainfo2.txt` from the root of the SD card so that when you insert a SD card into the unit, the annoying endless reading indicator does not appear.
 
 ### 4.3 Connecting to to your unit via console
-There are two ways to connect to your unit, UART or via USB and D-LINK.
+There are two ways to connect to your unit, [UART](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#431-connecting-via-uart) or via USB and [D-LINK](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#432-connecting-via-uart).
 
 #### 4.3.1 Connecting via UART
 Connect your UART dongle to the unit (how to) and to your USB and open the device manager to find out on which COM port it is:<br>
