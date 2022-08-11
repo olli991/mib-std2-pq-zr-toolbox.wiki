@@ -3,7 +3,8 @@ In this guide we want to show you a detailed instruction on how to install the T
 ### Content
 1. [Installation via SD](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#1-installing-the-toolbox-via-sd)
 2. Installation via eMMC
-3. Installtion via console/telnet
+3. Installation via console/telnet
+4. Accessing the Toolbox
 
 ***
 
@@ -48,5 +49,32 @@ Choose the release `MIBStd2_Online_Approval` and you'll get a list of all update
 Hit `Start` and the installation will start. The unit will reboot several times!
 
 
+
+***
+
+## 4. Accessing the Toolbox
+You've installed the Toolbox successfully and now want to access it?
+
+### 4.1 Activate Developer Mode / Engineering Mode of the unit
+The Toolbox is located inside the Green Menu. This menu is only accessable if your unit is in Developer / Engineering Mode.
+To activate this mode you need some kind of diagnostic software like OBD11, VCDS, VCP,...
+- Open the control module `5F`
+- Head into the `Adaptation channels`
+- Search for `Developer mode` and switch it to `active`*
+
+*With OBD11 it should just work like this. With VCDS you need to authorize yourself beforehand with `S12345`. In VCP you need to change the session to `Engineer Mode` and authorize yourself with the code `20103`.
+
+### 4.2 Accessing the Green Menu and the Toolbox
+If you managed to active Devmode on the Unit you'll have an additional entry in the `Service Menu` called `Testmode`:
+![MST2-Testmode](https://user-images.githubusercontent.com/55631413/184176280-bc584fb4-c522-4d1e-9674-60d8e1a3eca3.png)
+
+In the `Testmode` menu you'll find the `Green Engineering Menu` option:
+![MST2-Testmode-GEM](https://user-images.githubusercontent.com/55631413/184176604-c4c045cf-4668-4856-b407-7d67664429b6.png)
+
+After opening this you'll be greeted by the GEM (Green Engineering Menu). If your installation went successfully you'll now find the entry `mibstd2_ttolbox` in this menu:
+![MST2-GEM](https://user-images.githubusercontent.com/55631413/184176928-19107f35-0cde-47ce-b127-3d79f9c6d7d0.png)
+
+Opening this entry you'll be finally inside the Toolbox:
+![MST2-GEM-Toolbox](https://user-images.githubusercontent.com/55631413/184177120-017a48c9-5bc2-4846-a69c-c193d1ce4352.png)
 
 https://www.drive2.ru/l/600490854880126611/
