@@ -26,6 +26,7 @@ You can always "clone" the master branch of the repo. This way you can get chang
 To download the latest copy of the master branch, open the folowing menu and download it as ZIP:
 ![image](https://user-images.githubusercontent.com/55631413/183262516-2ec3a30c-a4a7-4840-badc-51ace5d7a644.png)
 
+
 ## 2. Installing the toolbox via SD
 **Additional info**
 If you're owning the following systems **with navigation**, then you can just install the toolbox via SD.
@@ -35,11 +36,11 @@ If you're owning the following systems **with navigation**, then you can just in
 
 _*SD installation on Seat units with firmware 05xx or VW above 06xx is not possible!_
 
-### 2.2 Unpack the content of the ZIP onto SD
+### 2.1 Unpack the content of the ZIP onto SD
 Unpack everything onto a clean SD. The root of your SD should look like this:
 ![image](https://user-images.githubusercontent.com/55631413/183262613-a6b0576c-8374-4334-9fef-6b964d64b4ba.png)
 
-### 2.3 Installing the toolbox
+### 2.2 Installing the toolbox
 Go into Servicemenu by longpressing the `Menu` button on your unit.
 
 It will kinda look like this (depending on your brand):
@@ -57,13 +58,33 @@ Choose the release `MIBStd2_Online_Approval` and you'll get a list of all update
 
 Hit `Start` and the installation will start. The unit will reboot several times!
 
-***
 
 ## 4. Installation via console/telnet
 This method is only possible if you've activated the console / telnet before. 
 Read more about that HERE.
 
-4.1 
+### 4.1 Unpack the content of the ZIP onto SD
+Unpack everything onto a clean SD. The root of your SD should look like this:
+![image](https://user-images.githubusercontent.com/55631413/183262613-a6b0576c-8374-4334-9fef-6b964d64b4ba.png)
+
+### (Optional) 4.2 Removing metainfo.txt
+Remove `metainfo2.txt` from the root of the SD card so that when you insert a SD card into the unit, the annoying endless reading indicator does not appear.
+
+### 4.3 Connecting to to your unit via console
+There are two ways to connect to your unit, UART or via USB and D-LINK.
+
+#### 4.3.1 Connecting via UART
+Connect your UART dongle to the unit (how to) and to your USB and open the device manager to find out on which COM port it is:
+![UART-Device Manager](https://user-images.githubusercontent.com/55631413/184188619-3f65f268-643b-4496-b0ce-93b465c1691a.png)
+
+Open up Putty or the tool of your desire and enter the `COM` port.
+Change the speed to `115200`.
+Choose connection type `Serial` and `Telnet`.
+![UART-Putty settings](https://user-images.githubusercontent.com/55631413/184189072-04ea3a66-8c6c-452f-8d79-d1f618a9e022.png)
+
+After that click on `Open` at the bottom.
+
+If you connected everything correctly you'll be greeted by the console.
 
 
 ***
