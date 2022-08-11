@@ -85,6 +85,30 @@ Choose connection type `Serial` and `Telnet`.<br>
 After that click on `Open` at the bottom.
 
 If you connected everything correctly you'll be greeted by the console.
+INSERT PICTURE HERE
+
+#### 4.3.2 Connection via D-LINK and Telnet
+Plug in the D-Link into the USB port of the unit and connect it to your computer via a network cable.
+
+Go into your computer's network adapter settings and change the IPv4 of your network card:<br>
+![DLINK-Network settings 1](https://user-images.githubusercontent.com/55631413/184198561-7d3ac248-1f03-4ffa-8210-124a81295b20.png)<br>
+![DLINK-Network settings 2](https://user-images.githubusercontent.com/55631413/184198592-a21e9fb9-c920-42c7-a3f7-cff0cb4a82f9.png)
+
+Open Putty or something else and enter the following details:
+- IP `192.168.1.4`
+- Port `23`
+- Connection type: `Other` and `Telnet`<br>
+![DLINK-Putty settings](https://user-images.githubusercontent.com/55631413/184198943-5d7f3fb1-306f-4708-a4a5-5ffb1513ad3e.png)
+
+After that click on `Open` at the bottom.
+
+You will be greeted by the consol login promt:<br>
+![DLINK-Terminal 1](https://user-images.githubusercontent.com/55631413/184199905-26709ad8-1fac-4a1a-a308-aecea5d4e04f.png)
+
+Enter login: `root` and Password: `root` and hit enter afterwards. If you see `imx6:/#` you're successfully connected:<br>
+![DLINK-Terminal 2](https://user-images.githubusercontent.com/55631413/184200548-4de9448a-b6bd-467f-a8b3-b23b4e1e8344.png)
+
+### 4.4 Inserting SD card and start installation
 
 
 ***
