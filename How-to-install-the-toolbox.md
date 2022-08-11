@@ -3,7 +3,7 @@ In this guide we want to show you a detailed instruction on how to install the T
 ### Content
 1. [Downloading the Toolbox](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#1-downloading-the-toolbox)
 2. [Installation via SD card / flashdrive](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#2-installing-the-toolbox-via-sd-card--flashdrive)
-3. Installation via eMMC
+3. [Installation via eMMC](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#3-installing-via-emmc)
 4. [Installation via console/telnet](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#4-installation-via-consoletelnet)
 5. [Accessing the Toolbox](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#5-accessing-the-toolbox)
 
