@@ -1,7 +1,7 @@
 In this guide we want to show you a detailed instruction on how to install the Toolbox.
 
 ### Content
-1. [Installation via SD](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#installing-the-toolbox-via-sd)
+1. [Installation via SD](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#1-installing-the-toolbox-via-sd)
 2. Installation via eMMC
 3. Installtion via console/telnet
 
