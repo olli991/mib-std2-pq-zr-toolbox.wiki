@@ -67,7 +67,9 @@ Hit `Start` and the installation will start. The unit will reboot several times!
 
 ## 3. Installation via eMMC
 This part is about to be written. WIP
-
+https://www.drive2.ru/l/600490854880126611/
+https://www.drive2.ru/l/580634774394112538/
+https://www.drive2.ru/l/568134976453739872/
 
 
 ## 4. Installation via console/telnet
