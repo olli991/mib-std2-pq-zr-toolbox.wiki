@@ -33,17 +33,17 @@ Unpack everything onto a clean SD. The root of your SD should look like this:
 Go into Servicemenu by longpressing the `Menu` button on your unit.
 
 It will kinda look like this (depending on your brand):
-![image](https://user-images.githubusercontent.com/55631413/183262923-1b2c29de-9b3a-49c3-bb57-4c632a7150d4.png)
+![MST2-Service Menu](https://user-images.githubusercontent.com/55631413/184170245-2b82543a-593e-4179-95e0-0d21e7e0291a.png)
 
 Click on `Software update/versions` and search for the `Update` button
-![image](https://user-images.githubusercontent.com/55631413/183262938-865f31d7-e56a-403b-a634-5cf35098a55b.png)
+![MST2-Software Info Screen](https://user-images.githubusercontent.com/55631413/184170416-f886a2d7-886f-461e-b3fd-1a14a01f51d1.png)
 
-After that choose the your SD, usually its not greyed out:
-![image](https://user-images.githubusercontent.com/55631413/183263022-51e90fb8-9074-42aa-a406-e6ce30cff184.png)
+After that choose `SD card`, usually its not greyed out:
+![MST2-Software Update 1](https://user-images.githubusercontent.com/55631413/184170460-35816fac-a5b8-4c10-b536-3009f9d91708.png)
 
 Choose the release `MIBStd2_Online_Approval` and you'll get a list of all updated modules next.
-INSERT TWO ADDITIONAL SCREENSHOTS HERE!
-
+![MST2-Software Update 2](https://user-images.githubusercontent.com/55631413/184170523-2d504128-2713-47b1-a838-360d6af8566d.png)
+![MST2-Software Update 3](https://user-images.githubusercontent.com/55631413/184170635-4937c520-2c0a-4cf0-ab56-50f349777119.png)
 Hit `Start` and the installation will start. The unit will reboot several times!
 
 
