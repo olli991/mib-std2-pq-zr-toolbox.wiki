@@ -103,7 +103,8 @@ After that click on `Open` at the bottom.
 
 If you connected everything correctly you'll be greeted by the console.<br>
 ![UART-Console 1](https://user-images.githubusercontent.com/55631413/184330913-dc8dc577-0b4c-402a-9b50-2e5701c3b049.jpg)<br>
-![UART-Console 2](https://user-images.githubusercontent.com/55631413/184330940-903b2c0d-88a0-423d-8083-bbcaa49113ba.jpg)
+![UART-Console 2](https://user-images.githubusercontent.com/55631413/184330940-903b2c0d-88a0-423d-8083-bbcaa49113ba.jpg)<br>
+<small>Pictures by [VadimSK](https://www.drive2.com/users/vadimsk/)</small>
 
 
 #### 4.3.2 Connection via D-LINK and Telnet
