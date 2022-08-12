@@ -90,7 +90,8 @@ Remove `metainfo2.txt` from the root of the SD card / flashdrive so that when yo
 There are two ways to connect to your unit, [UART](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#431-connecting-via-uart) or via USB and [D-LINK](https://github.com/olli991/mib-std2-pq-zr-toolbox/wiki/How-to-install-the-toolbox#432-connection-via-d-link-and-telnet).
 
 #### 4.3.1 Connecting via UART
-Connect your UART dongle to the unit (how to) and to your USB and open the device manager to find out on which COM port it is:<br>
+Connect your UART dongle to the unit and to your USB and open the device manager to find out on which COM port it is:<br>
+![UART-Connection](https://user-images.githubusercontent.com/55631413/184330431-18d0e042-8b7d-41e7-a14b-56a5145217fc.png)<br>
 ![UART-Device Manager](https://user-images.githubusercontent.com/55631413/184188619-3f65f268-643b-4496-b0ce-93b465c1691a.png)
 
 Open up Putty or the tool of your desire and enter the `COM` port.
