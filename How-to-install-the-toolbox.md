@@ -146,7 +146,7 @@ Enter the following command to start the installation. Change this command to th
 
 You'll get this:<br>
 ![Terminal-Installation](https://user-images.githubusercontent.com/55631413/184207551-cfcffa56-646e-42c9-b8a1-4c95c2de1a26.png)<br>
-_Pictures by [VadimSK](https://www.drive2.com/users/vadimsk/)_
+_Picture by [VadimSK](https://www.drive2.com/users/vadimsk/)_
 
 
 
