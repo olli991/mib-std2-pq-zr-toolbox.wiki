@@ -102,7 +102,9 @@ Choose connection type `Serial` and `Telnet`.<br>
 After that click on `Open` at the bottom.
 
 If you connected everything correctly you'll be greeted by the console.<br>
-INSERT PICTURE HERE
+![UART-Console 1](https://user-images.githubusercontent.com/55631413/184330913-dc8dc577-0b4c-402a-9b50-2e5701c3b049.jpg)<br>
+![UART-Console 2](https://user-images.githubusercontent.com/55631413/184330940-903b2c0d-88a0-423d-8083-bbcaa49113ba.jpg)
+
 
 #### 4.3.2 Connection via D-LINK and Telnet
 Plug in the D-Link into the USB port of the unit and connect it to your computer via a network cable.
